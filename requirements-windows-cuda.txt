@@ -1,0 +1,5 @@
+--extra-index-url https://download.pytorch.org/whl/cu129
+
+-r requirements.txt
+torch==2.8.0+cu129
+torchvision==0.23.0+cu129

@@ -1,0 +1,2 @@
+-r requirements-groundstation.txt
+ultralytics>=8.4.96,<9
