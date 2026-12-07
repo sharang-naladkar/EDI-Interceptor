@@ -1,31 +1,13 @@
-<a id="readme-top"></a>
 
-<p align="center">
-  <a href="https://swarm124.com">
-    <img src="https://raw.githubusercontent.com/swarm-subnet/swarm/main/swarm/assets/Swarm_2.png" alt="Swarm" width="50%" />
-  </a>
-</p>
 
-<h1 align="center">Swarm Interceptor V1</h1>
+<h1 align="center">AMI Interceptor V1</h1>
 
 <p align="center">
   <b>An open-source autonomous drone interceptor tested in the real world.</b><br/>
   Live RGB detection, target tracking, visual pursuit, reacquisition, and autonomous landing on a Tello drone.
 </p>
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=8vr6OenYD3g">
-    <img alt="Watch the demo" src="https://img.shields.io/badge/Watch%20the%20demo-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="LICENSE">
-    <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-F5D400?style=for-the-badge&labelColor=111111" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/swarm-subnet/swarm-interceptorV1/stargazers">
-    <img alt="GitHub stars" src="https://img.shields.io/github/stars/swarm-subnet/swarm-interceptorV1?style=for-the-badge&logo=github&label=Star" />
-  </a>
-</p>
+
 
 > This project controls physical propellers and autonomous flight. Start in
 > `--dashboard-only` mode, use propeller guards, keep a clear test area, and keep
